@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.maquetacion-container {
+  background-color: white;
+  width: 98vw;
+  height: 96vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+
+.header-azul {
+  background-color: #a9d1f7;
+  height: 15%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #5d8aa8;
+  font-weight: bold;
+  font-size: 2.2rem;
+  border-bottom: 5px solid #8db3d9;
+}
+
+
+.area-central {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.bloque-azul-total {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background-color: #82b1d7;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+
+.contenedor-tarjetas {
+  flex: 5;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+  flex-wrap: wrap; 
+}
+
+
+.footer-texto {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4a769b;
+  font-weight: bold;
+  font-size: 1.6rem;
+  padding-bottom: 10px;
+}
+
+.card-blanca {
+  background-color: #d9e9f9;
+  flex: 1;
+  min-width: 200px; 
+  height: 85%;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.card-arriba {
+  flex: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #5d8aa8;
+  padding: 10px;
+  text-align: center;
+}
+
+.card-abajo {
+  flex: 1; 
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4a769b;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
